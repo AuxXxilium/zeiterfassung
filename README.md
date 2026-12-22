@@ -55,6 +55,7 @@ Die Adresse der App bekommen Sie von Ihrem Administrator, dazu Benutzername und 
 
 Die Startseite. Hier stempeln Sie morgens mit **Kommen** ein und abends mit **Gehen** aus. Mit **Pause** beginnen Sie eine Pause, ein zweiter Druck beendet sie (je nach Einstellung läuft die Pause auch als Countdown ab).
 
+- **Zwischenzeit**: Sind Sie auf einer Baustelle fertig und fahren zur nächsten, tippen Sie auf **Zwischenzeit**. Die Zeit seit dem Einstempeln oder der letzten Zwischenzeit wird auf volle Viertelstunden aufgerundet, und Sie können sie gleich einem Auftrag zuordnen. Die Stempeluhr läuft weiter.
 - **Standort mitspeichern**: Auf Wunsch wird beim Stempeln der Standort gespeichert.
 - **Zeiten korrigieren**: Haben Sie das Stempeln vergessen, tragen Sie den Tag von Hand ein.
 - Rechts sehen Sie Ihr **Überstundenkonto** und wie viele Stunden Sie in diesem Monat schon gearbeitet haben.
@@ -101,7 +102,7 @@ Der Arbeitsnachweis ersetzt den Papierzettel. Er enthält:
 - **Fotos** von der Baustelle.
 - **Unterschrift**: Ihre Unterschrift, einmal unter *Mein Profil* hinterlegt, kommt automatisch auf das PDF.
 
-Ist alles eingetragen, tippen Sie auf **Senden**. Der Arbeitsnachweis steht dann bei der Verwaltung unter **Abrechnung**. Auf Wunsch geht er dabei zusätzlich **per E-Mail** an die hinterlegte Adresse. Das **PDF** können Sie jederzeit ansehen und herunterladen. Das zählt nicht als Senden. Jeder Arbeitsnachweis bekommt eine Nummer (A-00001, A-00002 …).
+Ist alles eingetragen, tippen Sie ganz unten auf **Senden**. Der Arbeitsnachweis steht dann bei der Verwaltung unter **Abrechnung**. Auf Wunsch geht er dabei zusätzlich **per E-Mail** an die hinterlegte Adresse. Das **PDF** können Sie jederzeit ansehen und herunterladen. Das zählt nicht als Senden. Jeder Arbeitsnachweis bekommt eine Nummer (A-00001, A-00002 …).
 
 | Liste | Ein Arbeitsnachweis |
 |---|---|
@@ -202,6 +203,8 @@ Sobald ein Mitarbeiter einen Arbeitsnachweis sendet, steht er hier. Es gibt drei
 - **Nicht versendet**: was Mitarbeiter geschrieben, aber noch nicht gesendet haben.
 
 Nach dem Abhaken ist der Arbeitsnachweis für alle gesperrt, auch für Administratoren. Die Kundenanschrift bleibt so, wie sie beim Abrechnen war, auch wenn der Auftrag später geändert wird.
+
+![Abrechnung, Ansicht „Abzurechnen“](bilder/abrechnung.png)
 
 ---
 
