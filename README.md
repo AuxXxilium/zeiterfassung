@@ -10,7 +10,7 @@ Zeiterfassung, Aufträge und Arbeitsnachweise für Handwerksbetriebe – im Brow
 
 - [Was die App kann](#was-die-app-kann)
 - [Für Mitarbeiter](#für-mitarbeiter)
-- [Für den Chef](#für-den-chef)
+- [Für die Verwaltung](#für-die-verwaltung)
 - [Für Administratoren](#für-administratoren)
 - [Wie gerechnet wird](#wie-gerechnet-wird)
 - [Installation](#installation) (eigene Anleitung: [INSTALLATION.md](INSTALLATION.md))
@@ -25,6 +25,7 @@ Zeiterfassung, Aufträge und Arbeitsnachweise für Handwerksbetriebe – im Brow
 | **Kalender** | Aufträge mit Termin, Urlaub und Weiterbildungen im Monat |
 | **Offene Aufträge** | Aufträge anlegen, übernehmen, planen und abhaken |
 | **Arbeitsnachweise** | Was wurde wo von wem wie lange gemacht – mit Material, Fotos und Unterschrift, als PDF oder per E-Mail |
+| **Abrechnung** (Verwaltung) | Versendete Arbeitsnachweise abhaken, sobald sie abgerechnet sind |
 | **Kunden** | Kundenkartei mit Adresse, Telefon und E-Mail, füllt sich von selbst |
 | **Lager** | Bestand und Mindestmengen, Bestellliste als PDF |
 | **Listen** (z. B. Wartungen) | Eigene Listen nach Schlagworten: wann war z. B. die letzte Wartung beim Kunden, wann ist die nächste fällig |
@@ -35,7 +36,7 @@ Zeiterfassung, Aufträge und Arbeitsnachweise für Handwerksbetriebe – im Brow
 Es gibt drei Arten von Benutzern:
 
 - **Mitarbeiter** sehen nur ihre eigenen Zeiten, ihre Aufträge und die Arbeitsnachweise, auf denen sie stehen.
-- **Der Chef** sieht zusätzlich die Zeiten, Berichte und Arbeitsnachweise aller Mitarbeiter und plant die Aufträge.
+- **Die Verwaltung** (z. B. Chef und Büro) sieht zusätzlich die Zeiten, Berichte und Arbeitsnachweise aller Mitarbeiter, plant die Aufträge und hakt ab, was abgerechnet ist.
 - **Administratoren** legen Mitarbeiter an, ändern Einstellungen und dürfen Zeiten korrigieren.
 
 Welche Bereiche jemand im Menü sieht, legt der Administrator je Mitarbeiter fest.
@@ -96,17 +97,19 @@ Der Arbeitsnachweis ersetzt den Papierzettel. Er enthält:
 - **Auftrag und Kundenanschrift.** Über die Lupe finden Sie Kunden aus der Kundenkartei.
 - **Arbeitsstunden.** Tippen Sie an, wer vor Ort war. Für jede Person und jeden Tag gibt es eine eigene Zeile mit Beginn, Ende und Pause. Auch Personen von außerhalb lassen sich eintragen.
 - **Durchgeführte Arbeiten.** Eine Zeile je Arbeit, dazu Bemerkungen.
-- **Material.** Abgetippt, aus dem Materialkatalog gewählt oder als **Foto** (z. B. eine handschriftliche Liste oder ein Lieferschein). Das Foto rückt die App automatisch gerade, wie eine Scanner-App.
+- **Material.** Abgetippt, aus dem Materialkatalog gewählt oder als **Foto** (z. B. eine handschriftliche Liste oder ein Lieferschein). Die Menge ist 1, solange Sie nichts anderes eintragen. Das Foto rückt die App automatisch gerade, wie eine Scanner-App.
 - **Fotos** von der Baustelle.
 - **Unterschrift**: Ihre Unterschrift, einmal unter *Mein Profil* hinterlegt, kommt automatisch auf das PDF.
 
-Fertig als **PDF** zum Herunterladen oder direkt **per E-Mail** an das Büro oder den Kunden. Jeder Arbeitsnachweis bekommt eine Nummer (A-00001, A-00002 …).
+Ist alles eingetragen, tippen Sie auf **Senden**. Der Arbeitsnachweis steht dann bei der Verwaltung unter **Abrechnung**. Auf Wunsch geht er dabei zusätzlich **per E-Mail** an die hinterlegte Adresse. Das **PDF** können Sie jederzeit ansehen und herunterladen. Das zählt nicht als Senden. Jeder Arbeitsnachweis bekommt eine Nummer (A-00001, A-00002 …).
 
 | Liste | Ein Arbeitsnachweis |
 |---|---|
 | ![Liste der Arbeitsnachweise](bilder/arbeitsnachweise.png) | ![Arbeitsnachweis bearbeiten](bilder/arbeitsnachweis.png) |
 
 In der Liste suchen Sie nach Kunde, Adresse, Arbeit, Material, Mitarbeiter, Datum oder Nummer.
+
+Neben jedem Arbeitsnachweis steht sein Status: *offen*, *erledigt*, *versendet* oder *abgerechnet*. **Abgerechnete Arbeitsnachweise sind gesperrt** und lassen sich nicht mehr ändern oder löschen. Muss doch etwas korrigiert werden, nimmt die Verwaltung die Abrechnung zurück.
 
 > Überschneiden sich Ihre Zeiten auf zwei Arbeitsnachweisen am selben Tag (z. B. ein Notdienst mitten in einem Baustellentag), kürzt die App die längere Zeile automatisch. So wird keine Stunde doppelt gezählt. Was gekürzt wurde, zeigt die App nach dem Speichern an.
 
@@ -180,9 +183,9 @@ Der runde Knopf mit Ihren Initialen oben rechts öffnet:
 
 ---
 
-## Für den Chef
+## Für die Verwaltung
 
-Der Chef hat alles, was Mitarbeiter haben, und zusätzlich:
+Die Verwaltung hat alles, was Mitarbeiter haben, und zusätzlich:
 
 - **Zeiterfassung, Überstundenkonto und Monatsbericht aller Mitarbeiter** ansehen und herunterladen (oben einen Mitarbeiter wählen)
 - **Alle Arbeitsnachweise** sehen
@@ -190,11 +193,21 @@ Der Chef hat alles, was Mitarbeiter haben, und zusätzlich:
 - **Kalender** für alle oder einen Mitarbeiter, dazu **Weiterbildungen** anlegen. Wer teilnimmt, bekommt an diesen Tagen automatisch die normale Arbeitszeit eingetragen.
 - **Urlaubsanspruch** und Resturlaub der Mitarbeiter einstellen
 
+### Abrechnung
+
+Sobald ein Mitarbeiter einen Arbeitsnachweis sendet, steht er hier. Es gibt drei Ansichten:
+
+- **Abzurechnen**: alles Versendete, das noch nicht abgerechnet ist, nach Monat und mit den ältesten zuerst. Setzen Sie das Häkchen, wenn die Rechnung geschrieben ist.
+- **Abgerechnet**: mit Datum und wer es abgehakt hat. Ein Tipp auf das Häkchen nimmt die Abrechnung nach einer Rückfrage zurück.
+- **Nicht versendet**: was Mitarbeiter geschrieben, aber noch nicht gesendet haben.
+
+Nach dem Abhaken ist der Arbeitsnachweis für alle gesperrt, auch für Administratoren. Die Kundenanschrift bleibt so, wie sie beim Abrechnen war, auch wenn der Auftrag später geändert wird.
+
 ---
 
 ## Für Administratoren
 
-Administratoren sehen alles und haben unten im Menü den Bereich **Verwaltung**.
+Administratoren sehen alles und haben unten im Menü den Bereich **Administration**.
 
 ### Erster Start
 
@@ -209,7 +222,7 @@ Administratoren sehen alles und haben unten im Menü den Bereich **Verwaltung**.
 
 Hier legen Sie Mitarbeiter an und bearbeiten sie: Benutzername, Name, Personalnummer, E-Mail und Startpasswort. Außerdem:
 
-- **Rolle**: Mitarbeiter, Chef oder Administrator
+- **Rechte**: Mitarbeiter, Verwaltung oder Administrator (beides zusammen ist möglich)
 - **Sichtbare Bereiche**: welche Seiten der Mitarbeiter im Menü hat. Jede Liste ist ein eigener Bereich, z. B. „Wartungen“ nur für Servicemonteure oder „Lager“ nur fürs Lager.
 - **Urlaub**: Anspruch pro Jahr und Rest aus dem Vorjahr
 - **Ohne feste Arbeitszeiten**: für Aushilfen ohne Sollzeit
